@@ -1,0 +1,157 @@
+{
+  "generated_at": "2026-12-04T21:33:00Z",
+  "generated_at_ct": "2026-12-04 15:33 CT",
+  "session_date": "2026-12-04",
+  "market_state": "closed",
+  "universe": {
+    "watched": 36,
+    "candidates": 34,
+    "with_options": 0,
+    "pinned": 36
+  },
+  "stats": {
+    "bullish_flow": 0,
+    "bearish_flow": 0,
+    "firing": 0,
+    "high_conviction": 0
+  },
+  "etf_flows": {
+    "as_of_session": "2026-12-04",
+    "flow_session": "2026-12-03",
+    "funds": [
+      {
+        "ticker": "SMH",
+        "flow_1d": -2838718080.0,
+        "baseline_session": "2026-12-03",
+        "streak": 1,
+        "flow_1m": 236968705.0,
+        "aum": 57696971922.5724,
+        "so": 126791874.0,
+        "nav": 469.2096,
+        "split_suppressed": false,
+        "flow_session": "2026-12-03"
+      },
+      {
+        "ticker": "SOXX",
+        "flow_1d": 795367576.8,
+        "baseline_session": "2026-12-03",
+        "streak": 1,
+        "flow_1m": -2416353270.325563,
+        "aum": 38079769956.0,
+        "so": 269900000.0,
+        "nav": 147.290292,
+        "split_suppressed": false,
+        "flow_session": "2026-12-03"
+      },
+      {
+        "ticker": "SOXL",
+        "flow_1d": -352454600.0,
+        "baseline_session": "2026-12-03",
+        "streak": 1,
+        "flow_1m": 3238982500.0,
+        "aum": 16076278025.4,
+        "so": 381950060.0,
+        "nav": 47.629,
+        "split_suppressed": false,
+        "flow_session": "2026-12-03"
+      },
+      {
+        "ticker": "SOXS",
+        "flow_1d": 36894200.0,
+        "baseline_session": "2026-12-03",
+        "streak": 1,
+        "flow_1m": -5294097250.0,
+        "aum": 1313378492.112,
+        "so": 29368272.0,
+        "nav": 38.836,
+        "split_suppressed": false,
+        "flow_session": "2026-12-03"
+      },
+      {
+        "ticker": "DRAM",
+        "flow_1d": 6124622.0,
+        "baseline_session": "2026-12-03",
+        "streak": 1,
+        "flow_1m": -2575828292.0,
+        "aum": 13432457215.0,
+        "so": 319450000.0,
+        "nav": 43.7473,
+        "split_suppressed": false,
+        "flow_session": "2026-12-03"
+      },
+      {
+        "ticker": "DIA",
+        "flow_1d": 153487758.29999998,
+        "baseline_session": "2026-12-03",
+        "streak": 2,
+        "flow_1m": 1218859870.0500042,
+        "aum": 45659428457.412,
+        "so": 89092867.0,
+        "nav": 511.625861,
+        "split_suppressed": false,
+        "flow_session": "2026-12-03"
+      },
+      {
+        "ticker": "SPY",
+        "flow_1d": 776147619.45,
+        "baseline_session": "2026-12-03",
+        "streak": 2,
+        "flow_1m": 1608206398.800002,
+        "aum": 789955214887.265,
+        "so": 1069432116.0,
+        "nav": 739.188209,
+        "split_suppressed": false,
+        "flow_session": "2026-12-03"
+      },
+      {
+        "ticker": "QQQ",
+        "flow_1d": 2890034300.0,
+        "baseline_session": "2026-12-03",
+        "streak": 1,
+        "flow_1m": 12136173450.0,
+        "aum": 463558475200.0,
+        "so": 695900000.0,
+        "nav": 672.101,
+        "split_suppressed": false,
+        "flow_session": "2026-12-03"
+      },
+      {
+        "ticker": "TQQQ",
+        "flow_1d": -214538800.0,
+        "baseline_session": "2026-12-03",
+        "streak": 1,
+        "flow_1m": 3872259110.0,
+        "aum": 31584956570.0,
+        "so": 604550000.0,
+        "nav": 53.6347,
+        "split_suppressed": false,
+        "flow_session": "2026-12-03"
+      },
+      {
+        "ticker": "MAGS",
+        "flow_1d": 29522416.0,
+        "baseline_session": "2026-12-03",
+        "streak": 5,
+        "flow_1m": 73203034.0,
+        "aum": 5025817930.0,
+        "so": 74050000.0,
+        "nav": 67.0964,
+        "split_suppressed": false,
+        "flow_session": "2026-12-03"
+      }
+    ]
+  },
+  "big_orders": [],
+  "big_orders_capped": [],
+  "conviction": [],
+  "swing": [],
+  "notes": {
+    "flow_proxy": "Net flow = call premium traded minus put premium traded (volume x last x 100). Free data can't see buy/sell side \u2014 this is premium changing hands, not directional order flow.",
+    "delay": "Options data is 15-minute delayed (CBOE free feed). Stock prices update live every 30s (TradingView Cboe One).",
+    "tilt": "Aggressor tilt classifies each contract's last trade against its bid/ask each refresh (near ask = bought, near bid = sold) and accumulates the day's classified premium: calls bought + puts sold = bullish, calls sold + puts bought = bearish. It samples one trade per contract per ~7-min cycle \u2014 a sampled proxy, not the full tape.",
+    "flow_pct": "Flow % is the premium-weighted put/call split for 0-7 DTE: whichever side holds the larger share of the dollars traded, shown as a percentage. C/P counts contracts, Flow % counts dollars \u2014 they disagree when one side's options are far more expensive, which is how a put-heavy day can hide behind a balanced contract ratio. Display only, not a scoring input.",
+    "oi_confirm": "OI-confirm checks whether yesterday's 2wk-6mo flow became held positions: open interest up >=25% of yesterday's volume = OPENING, down >=25% = CLOSING, else CHURN.",
+    "etf_flows": "Semi ETF flows = day-over-day change in each fund's shares outstanding x NAV \u2014 real money entering or leaving the fund wrapper (ETFs create/destroy shares as money moves), one reading per session. Mixes retail and institutional money; context only, never a scoring input. 1M flow comes straight from TradingView.",
+    "big_orders": "Biggest orders = the options contracts with the most dollars traded today across the whole watch list (volume x last x 100), strikes within 20% of the stock price, expiring inside 12 months. Each row is one contract's WHOLE SESSION, not a single order \u2014 free data publishes per-contract daily totals, not a trade-by-trade tape, so an individual block or sweep can't be seen here. As with net flow there is no buy/sell side: a big put row can be a hedge, a bearish bet, or someone selling puts. At most 3 rows per ticker, so one busy name can't say the same thing five times; any name that earned more rows than it got is listed under the board. Display only."
+  }
+}
